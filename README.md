@@ -49,8 +49,7 @@ Before hitting the keys, ensure you **click inside the game graphics window** to
 ---
 
 ## 📦 How to Run the Application
-
-1. **Clone the repository:**
+**Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/singularity-pull.git](https://github.com/YOUR_USERNAME/singularity-pull.git)
-   cd singularity-pull
+   git clone [https://github.com/gunavathibaskaran170/Open-CV-project.git](https://github.com/gunavathibaskaran170/Open-CV-project.git)
+   cd Open-CV-project
